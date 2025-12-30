@@ -1,7 +1,6 @@
 package oktavia;
 import java.util.Scanner;
 
-// ================= ABSTRACT CLASS =================
 abstract class Penumpang {
     protected String nama;
     protected String noTiket;
@@ -26,7 +25,6 @@ abstract class Penumpang {
     }
 }
 
-// ================= REGULER =================
 class PenumpangReguler extends Penumpang {
 
     public PenumpangReguler(String nama, String noTiket) {
@@ -39,7 +37,6 @@ class PenumpangReguler extends Penumpang {
     }
 }
 
-// ================= VIP =================
 class PenumpangVIP extends Penumpang {
 
     public PenumpangVIP(String nama, String noTiket) {
@@ -56,3 +53,4 @@ class PenumpangVIP extends Penumpang {
 class InputPenumpang {
     protected Scanner input = new Scanner(System.in);
 }
+
